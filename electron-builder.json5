@@ -1,0 +1,19 @@
+{
+  "appId": "com.studydesk.app",
+  "productName": "StudyDesk",
+  "directories": {
+    "output": "release/${version}"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "electron/infrastructure/db/migrations/*.sql"
+  ],
+  "win": {
+    "target": ["nsis"]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

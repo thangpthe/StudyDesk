@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+.DS_Store
+.tmp-grammar/
+.tmp-toeic-vocab/
+.tmp-toeic-vocab-source/
+docs/
